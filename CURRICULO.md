@@ -1,0 +1,28 @@
+# Currículo | Carlos Eduardo Acevedo Rodriguez
+
+**Pesquisador autodidata em programação e matemática aplicada · Fundador da TPL**  
+Campo Largo, Paraná, Brasil
+
+## Formação e trajetória
+
+Comecei a estudar programação pelo celular e continuei em um computador antigo. As aulas de Gustavo Guanabara fizeram parte da minha formação autodidata. Ao longo desse percurso, estudei Python, JavaScript, PHP e C++. Hoje uso a programação para investigar perguntas matemáticas e construir testes que outra pessoa possa repetir.
+
+## Experiência em pesquisa e desenvolvimento
+
+Na TPL, sou responsável pelo desenvolvimento matemático e computacional. Para construir um teste, começo por definir qual propriedade deve permanecer válida quando uma condição muda. Escrevo o programa, examino os casos em que a propriedade falha e registro o código, os dados e a saída da execução.
+
+Entre os trabalhos que desenvolvi estão testes de decodificadores de códigos de superfície, usados em correção de erros quânticos, e a verificação de resultados de implementações criptográficas com vetores de teste de referência. O projeto está em fase de prova de conceito.
+
+A TPL nasceu em Campo Largo. Andressa da Silva Fonseca é minha parceira de pesquisa desde a origem. Compartilhamos a participação no projeto em partes iguais.
+
+## Registro e trabalho público
+
+- **Registro de programa de computador no INPI:** BR512026009969-2.
+- [Repositório público de estudos de programação](https://github.com/Eduardo77117711/curso-c-)
+- [Perfil e repositórios públicos no GitHub](https://github.com/Eduardo77117711?tab=repositories)
+
+## Compromisso da pesquisa
+
+Nunca usar para guerra, dano ao humano ou destruição mútua assegurada. Ferramenta baseada no amor, na vida, na paz e no aproveitamento humano.
+
+O que permanece quando tudo muda.
