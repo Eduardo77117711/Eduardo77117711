@@ -26,3 +26,18 @@ A TPL nasceu em Campo Largo. Andressa da Silva Fonseca é minha parceira de pesq
 Nunca usar para guerra, dano ao humano ou destruição mútua assegurada. Ferramenta baseada no amor, na vida, na paz e no aproveitamento humano.
 
 O que permanece quando tudo muda.
+
+
+---
+
+## Fontes · conferidas em 23/12/2026
+
+| Afirmação | Instituição | Fonte |
+|---|---|---|
+| Vetores criptográficos de referência | NIST | https://doi.org/10.6028/NIST.FIPS.203 · https://doi.org/10.6028/NIST.FIPS.202 · execução pública: https://github.com/Eduardo77117711/tpl-prova-aberta |
+| Códigos de superfície | — | sem fonte pública: repositório privado até 25/02/2027 |
+| Aulas de Gustavo Guanabara | Curso em Vídeo | declaração do autor; link não conferido hoje |
+| INPI BR512026009969-2 | INPI | declaração do autor; link não conferido hoje |
+| Andressa da Silva Fonseca, 50-50 | — | declaração do autor |
+
+Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
